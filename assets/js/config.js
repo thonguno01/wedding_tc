@@ -82,7 +82,7 @@ const CONFIG = {
     ],
 
     /* ---------- API Google Apps Script (lời chúc) ---------- */
-    wishApiUrl: "https://script.google.com/macros/s/AKfycbyA6QehZwvbkj_If8F-_6QuQR8cKjhbUHEPTlUumTwHDPaxb5U5A0q5hur3gSKQ9C0hEg/exec",
+    wishApiUrl: "https://script.google.com/macros/s/AKfycby24-8M3RYZ0oTBRCecwm_A-zk0oMEXE1WaxwqVWoyaGSjlyU8b6I5EP6j5FeQqJtOXIQ/exec",
 
     /* ---------- Thông tin ngân hàng / VietQR (phong bao mừng cưới) ---------- */
     bank: {
