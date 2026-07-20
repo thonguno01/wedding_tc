@@ -62,16 +62,24 @@ const CONFIG = {
 
     /* ---------- Album ảnh ---------- */
     gallery: [
-        {src: "./assets/images/anh1.jpg", size: "large", rotate: "left"},
-        {src: "./assets/images/anh2.jpg", size: "normal", rotate: "left"},
-        {src: "./assets/images/anh3.jpg", size: "normal", rotate: "right"},
-        {src: "./assets/images/anh4.jpg", size: "large", rotate: "left"},
-        {src: "./assets/images/anh5.jpg", size: "normal", rotate: "left"},
-        {src: "./assets/images/anh6.jpg", size: "normal", rotate: "right"},
-        {src: "./assets/images/anh7.jpg", size: "normal", rotate: "left"},
-        {src: "./assets/images/anh8.jpg", size: "normal", rotate: "right"},
-    ],
+        { src: "./assets/images/anh_tc_4.jpg", layout: "large", reveal: "scale" },
 
+        { src: "./assets/images/anh_tc_1.jpg", layout: "half", reveal: "left" },
+        { src: "./assets/images/anh_tc_2.jpg", layout: "half", reveal: "right" },
+        { src: "./assets/images/anh_tc_3.jpg", layout: "half", reveal: "left" },
+
+
+        { src: "./assets/images/anh_tc_5.jpg", layout: "third", reveal: "left" },
+        { src: "./assets/images/anh_tc_7.jpg", layout: "third", reveal: "right" },
+
+        { src: "./assets/images/anh_tc_8.jpg", layout: "half", reveal: "left" },
+        { src: "./assets/images/anh_tc_9.jpg", layout: "half", reveal: "right" },
+
+        { src: "./assets/images/anh_tc_10.jpg", layout: "half", reveal: "scale" },
+
+        { src: "./assets/images/anh_tc_11.jpg", layout: "half", reveal: "left" },
+        { src: "./assets/images/anh_tc_12.jpg", layout: "half", reveal: "right" }
+    ],
     /* ---------- Lịch trình ngày cưới ---------- */
     timeline: [
         {time: "07:00", title: "Lễ Ăn Hỏi", place: "TƯ GIA NHÀ GÁI", side: "left"},

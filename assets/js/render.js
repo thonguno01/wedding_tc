@@ -101,19 +101,38 @@ const Render = {
     renderGallery() {
         const wrap = document.querySelector('.gallery');
         if (!wrap) return;
+        // wrap.innerHTML = CONFIG.gallery.map((item, i) => {
+        //     const sizeClass = item.size === 'large' ? ' gallery-large' : '';
+        //     const revealAttr = item.size === 'large'
+        //         ? 'data-reveal-scale'
+        //         : (item.rotate === 'right' ? 'data-reveal-rotate-r' : 'data-reveal-rotate-l');
+        //     return `
+        //     <div class="gallery-item${sizeClass}" ${revealAttr}>
+        //         <a href="${item.src}" data-fancybox="gallery" data-caption="Ảnh cưới #${i + 1}">
+        //             <img src="${item.src}" alt="Gallery image ${i + 1}" />
+        //         </a>
+        //     </div>
+        // `;
+        // }).join('');
         wrap.innerHTML = CONFIG.gallery.map((item, i) => {
-            const sizeClass = item.size === 'large' ? ' gallery-large' : '';
-            const revealAttr = item.size === 'large'
-                ? 'data-reveal-scale'
-                : (item.rotate === 'right' ? 'data-reveal-rotate-r' : 'data-reveal-rotate-l');
+
+            const revealMap = {
+                scale: "data-reveal-scale",
+                left: "data-reveal-rotate-l",
+                right: "data-reveal-rotate-r"
+            };
+
             return `
-            <div class="gallery-item${sizeClass}" ${revealAttr}>
-                <a href="${item.src}" data-fancybox="gallery" data-caption="Ảnh cưới #${i + 1}">
-                    <img src="${item.src}" alt="Gallery image ${i + 1}" />
-                </a>
-            </div>
-        `;
-        }).join('');
+        <div class="gallery-item ${item.layout}" ${revealMap[item.reveal] || ""}>
+            <a href="${item.src}"
+               data-fancybox="gallery"
+               data-caption="Ảnh cưới #${i+1}">
+                <img src="${item.src}" alt="Gallery ${i+1}">
+            </a>
+        </div>
+    `;
+
+        }).join("");
         Fancybox.bind('[data-fancybox="gallery"]', {
             // Hiệu ứng chuyển ảnh mượt trên mobile
             Image: {
